@@ -1,0 +1,6 @@
+Token type: NUM, Value: 42 at line 1, column 1
+Token type: OPERATOR '+' at line 1, column 3
+Token type: STRING, Value: "Hello
+World" at line 1, column 5
+Token type: ID, Value: ident_123 at line 2, column 1
+Token type: STRING, Value: "Unterminated" at line 5, column 1
